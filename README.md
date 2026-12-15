@@ -1,3 +1,13 @@
+# Natural Gas Supply Simulation (Czech Republic)
+
+A discrete simulation model of natural gas supply in the Czech Republic: transit routes, underground storage, LNG imports and seasonal demand. It is built from a Petri net and implemented in C++ with the SIMLIB library. Experiments cover route outages, storage levels and LNG capacity, and Python scripts plot the results. Project for the Modelling and Simulation course (IMS) at FIT BUT. The full study is in [studie.pdf](studie.pdf).
+
+**Tech stack:** C++, SIMLIB, Python (matplotlib), Make
+
+---
+
+*The rest of this README is in Czech.*
+
 IMS projekt T9 - Preprava, uprava a skladovani ropy a zemniho plynu
 ==================================================================
 
